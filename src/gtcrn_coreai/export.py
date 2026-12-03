@@ -83,7 +83,6 @@ def export_model(
         )
         .to_coreai()
     )
-    program.optimize()
     output.parent.mkdir(parents=True, exist_ok=True)
     program.save_asset(output, _metadata(variant))
     return output

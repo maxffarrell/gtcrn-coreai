@@ -11,12 +11,12 @@ requires-python = ">=3.11,<3.14"
 license = { file = "LICENSE" }
 authors = [{ name = "Max Farrell" }]
 dependencies = [
-    "coreai-core==1.0.0b2",
-    "coreai-torch==0.4.1",
+    "coreai-core==1.0.0",
+    "coreai-torch==0.4.4",
     "einops==0.8.1",
     "numpy==2.4.2",
     "soundfile==0.13.1",
-    "torch==2.11.0",
+    "torch==2.13.0",
 ]
 
 [project.scripts]
@@ -48,3 +48,6 @@ select = ["E", "F", "I", "UP", "B", "SIM"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 markers = ["integration: exports and runs a Core AI asset"]
+
+[tool.uv]
+constraint-dependencies = ["filelock==4.2.1", "pillow==13.0.0", "setuptools==84.1.0"]
